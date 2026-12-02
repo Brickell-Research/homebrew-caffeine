@@ -2,18 +2,18 @@ class CaffeineLang < Formula
   desc "Caffeine programming language"
   homepage "https://caffeine-lang.run"
   license "GPL-3.0-only"
-  version "6.3.3"
+  version "6.3.4"
 
   # Platform-specific downloads — binaries hosted on the caffeine repo
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/Brickell-Research/caffeine/releases/download/v6.3.3/caffeine-6.3.3-macos-x64.tar.gz"
-    sha256 "c61bb9f19be9221c71f4e904cd4676f833a5496cd995995fde5222ec5e87d8a0"
+    url "https://github.com/Brickell-Research/caffeine/releases/download/v6.3.4/caffeine-6.3.4-macos-x64.tar.gz"
+    sha256 "73c1815ffa1ffcdbecb6c11f4d0a735b9903bc6e403350abc84b8392edc14c3d"
   elsif OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/Brickell-Research/caffeine/releases/download/v6.3.3/caffeine-6.3.3-macos-arm64.tar.gz"
-    sha256 "029cd2ec46cacfb9c52d64dc9a9c76eb53bb8d18388df62f2d29a58c4539bd46"
+    url "https://github.com/Brickell-Research/caffeine/releases/download/v6.3.4/caffeine-6.3.4-macos-arm64.tar.gz"
+    sha256 "6ba06943a4fbe19fd99ca1d5d6e13f4aafd90c6b6fd7cc7d14deea8f620b956c"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/Brickell-Research/caffeine/releases/download/v6.3.3/caffeine-6.3.3-linux-x64.tar.gz"
-    sha256 "9f0f37a0445ed720d49c23a486b42e9451f3bfaa0949d11d20f71be3c1a2c82c"
+    url "https://github.com/Brickell-Research/caffeine/releases/download/v6.3.4/caffeine-6.3.4-linux-x64.tar.gz"
+    sha256 "3245f72746debd9ec81c2a7ff9dcc429016d95709d870fecd53bf45e123764a6"
   end
 
   def install
